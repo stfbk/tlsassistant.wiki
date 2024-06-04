@@ -1,5 +1,3 @@
-# Default Name
-
 While creating a mitigation, you **must**:
 
 * Set the name of the mitigation coherent to the module
